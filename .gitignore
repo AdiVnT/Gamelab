@@ -1,0 +1,45 @@
+
+# Environment
+/.env
+/.env.*
+!/.env.example
+
+# Dependencies
+/vendor/
+/node_modules/
+
+# Laravel generated files
+/public/hot
+/public/storage
+/public/build
+/storage/*.key
+/storage/logs/*
+/storage/framework/cache/*
+/storage/framework/sessions/*
+/storage/framework/views/*
+/storage/app/private/*
+/storage/app/public/*
+/bootstrap/cache/*
+
+# Local database
+/database/database.sqlite
+*.sqlite
+
+# Local development tools
+/.claude/
+/.mcp.json
+/boost.json
+/AGENTS.md
+/CLAUDE.md
+
+# Test cache
+/.phpunit.cache
+/.phpunit.result.cache
+
+# Generated development files
+/public/fonts-manifest.dev.json
+
+# Other
+*.log
+.DS_Store
+Thumbs.db
