@@ -1,6 +1,13 @@
 
 <nav class="game-navbar" aria-label="Main navigation">
     <div class="game-navbar__inner">
+        <label for="sidebar-toggle"
+       class="sidebar-toggle-button"
+       aria-label="Buka atau tutup menu">
+    <span></span>
+    <span></span>
+    <span></span>
+</label>
 
         <div class="game-navbar__menu" aria-label="Primary navigation">
             <a href="/" class="game-navbar__link {{ request()->is('/') ? 'is-active' : '' }}">

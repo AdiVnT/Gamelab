@@ -1,5 +1,5 @@
 
-<aside class="game-sidebar" aria-label="Sidebar navigation">
+<aside class="game-sidebar" id="game-sidebar" aria-label="Sidebar navigation">
     <div class="game-sidebar__header">
         <a href="/" class="game-sidebar__brand" title="GameLab">
             <span class="game-sidebar__brand-mark" aria-hidden="true">G</span>
